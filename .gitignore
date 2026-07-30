@@ -1,0 +1,9 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datasets / Cache
+*.csv
+make_notebook.py
+__pycache__/
+*.pyc
+.DS_Store
